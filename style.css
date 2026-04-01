@@ -8,7 +8,7 @@ body {
 
 header {
   /* background-color: rgb(0, 255, 255); */
-  background-color: #00C4C4;
+  background-color: #2563eb;
   padding: 15px;
   box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
 }
@@ -55,11 +55,11 @@ input {
     border-radius: 5px;    
 }
 input:hover {
-    border: 1px solid #00C4C4;
+    border: 1px solid #2563eb;
 }
 input:focus {
-  box-shadow: 0 2px 3px #00C4C4;
-  border: 1px solid #00C4C4;
+  box-shadow: 0 2px 3px #2563eb;
+  border: 1px solid #2563eb;
 
 }
 input::-webkit-outer-spin-button,
@@ -78,7 +78,7 @@ input::-webkit-outer-spin-button,
   width: 140px;
   height: 40px;
   border-radius: 20px;
-  background-color: rgba(0, 255, 255, 0.734);
+  background-color: #2563eb;
   color: black;
   border: none;
 
@@ -90,5 +90,5 @@ button:hover{
     margin-top: 20px;
     font-size: 20px;
     font-weight: bold;
-    color:rgb(0, 255, 255);
+    color:#2563eb;
 }
